@@ -1,0 +1,149 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spark – Meet Someone Special</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+<header><div class="w top">
+  <a class="brand" href="#home" aria-label="Spark home">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d7d"/><stop offset="1" stop-color="#ff8a5c"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#lg)"/><path d="M32 50S14 39 14 26a9 9 0 0118-4 9 9 0 0118 4c0 13-18 24-18 24z" fill="#fff"/></svg>
+    <span class="logo">spark<b>.</b></span>
+  </a>
+  <nav class="links" id="nav">
+    <a href="#home" data-p="home">Home</a><a href="#discover" data-p="discover">Discover</a><a href="#matches" data-p="matches">Matches <span class="cnt" id="navCnt" hidden></span></a><a href="#profile" data-p="profile">Profile</a><a href="#about" data-p="about">About</a><a href="#contact" data-p="contact">Contact</a>
+  </nav>
+  <button class="burger" id="bg" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></header>
+
+<main>
+<!-- HOME -->
+<div class="page" id="p-home">
+  <section class="hero"><div class="in w">
+    <span class="pill">💕 18+ · FREE TO TRY</span>
+    <h1>Meet someone <em>who gets you</em></h1>
+    <p>Swipe, match and chat with people near you. Real conversations start with a little spark.</p>
+    <a class="btn" href="#discover">Start matching →</a><a class="btn ghost" href="#about">How it works</a>
+  </div></section>
+  <div class="w">
+    <div class="steps">
+      <div><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&h=420&q=70" alt="Smiling woman" loading="lazy" data-e="📸"><span>1</span><h3>Create your profile</h3><p>Add a photo, a bio and your interests.</p></div>
+      <div><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&h=420&q=70" alt="Friends laughing" loading="lazy" data-e="💕"><span>2</span><h3>Swipe and match</h3><p>Like people you click with. If they like you back, it’s a match.</p></div>
+      <div><img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&h=420&q=70" alt="Couple talking" loading="lazy" data-e="💬"><span>3</span><h3>Start talking</h3><p>Break the ice and plan a first date.</p></div>
+    </div>
+    <h2 class="sec">People you might like</h2>
+    <div class="pgrid" id="previews"></div>
+    <div style="text-align:center;margin:18px 0"><a class="btn out" href="#discover">See more people →</a></div>
+    <h2 class="sec">Great first-date ideas</h2>
+    <div class="ideas">
+      <div><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&h=450&q=70" alt="Cinema" loading="lazy" data-e="🎬"><h3>🎬 Movie night</h3><p>Pick a film you both love, then talk about it over snacks.</p></div>
+      <div><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&h=450&q=70" alt="Coffee date" loading="lazy" data-e="☕"><h3>☕ Coffee &amp; chat</h3><p>Relaxed, short and easy to leave or extend.</p></div>
+      <div><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=600&h=450&q=70" alt="Picnic" loading="lazy" data-e="🧺"><h3>🧺 Picnic in the park</h3><p>Bring snacks, music and good stories.</p></div>
+      <div><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&h=450&q=70" alt="Beach sunset" loading="lazy" data-e="🌅"><h3>🌅 Beach sunset</h3><p>A golden-hour walk makes conversation flow.</p></div>
+    </div>
+    <section class="promo"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&h=600&q=70" alt="Happy couple" loading="lazy" data-e="💞"><div><span class="tag">SAMPLE STORY</span><h2>“We matched over a shared love of jollof debates.”</h2><p>Ada &amp; Tunde, a made-up example of how a small spark can start something lovely.</p><a class="btn" href="#discover">Find your spark</a></div></section>
+  </div>
+</div>
+
+<!-- DISCOVER -->
+<div class="page" id="p-discover"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1400&q=70')"><h1>Discover</h1></div>
+
+  <div class="gate" id="gate"><form class="card2" id="signup" autocomplete="off" novalidate><h2>Create your profile</h2><p class="sub">You must be 18 or older. This is a demo, so your profile stays on this device.</p>
+    <div class="two-f"><input class="f" id="sN" maxlength="25" placeholder="First name *"><input class="f" id="sA" type="number" min="18" max="99" placeholder="Age (18+) *"></div>
+    <div class="two-f"><select class="f" id="sG" aria-label="I am"><option value="">I am… *</option><option>Woman</option><option>Man</option></select><select class="f" id="sI" aria-label="Show me"><option value="">Show me… *</option><option>Women</option><option>Men</option><option>Everyone</option></select></div>
+    <select class="f" id="sC" aria-label="City"></select>
+    <textarea class="f" id="sB" rows="3" maxlength="220" placeholder="A short bio (optional)"></textarea>
+    <label class="chk"><input type="checkbox" id="sOk"> I’m 18 or older and agree to chat respectfully</label>
+    <p class="err" id="sErr"></p><button class="btn" type="submit" style="width:100%">Start discovering</button></form></div>
+
+  <div class="dwrap" id="dwrap" hidden>
+    <div class="dbar"><span id="dInfo"></span><a href="#profile" class="link">Change preferences</a></div>
+    <div class="deck" id="deck" aria-live="polite"></div>
+    <div class="acts"><button class="rb pass" id="bPass" aria-label="Pass">✕</button><button class="rb undo" id="bUndo" aria-label="Undo last pass">↺</button><button class="rb star" id="bStar" aria-label="Super like">★</button><button class="rb like" id="bLike" aria-label="Like">♥</button></div>
+    <p class="hint">Tip: drag the card, or use ← pass and → like on your keyboard.</p>
+  </div>
+</div></div>
+
+<!-- MATCHES -->
+<div class="page" id="p-matches"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1400&q=70')"><h1>Matches</h1></div>
+  <div class="need" data-need hidden><div class="card2"><h3>Create your profile first</h3><p class="sub">Then you can match and chat.</p><a class="btn" href="#discover">Get started</a></div></div>
+  <div class="mapp" id="mapp" hidden data-view="list">
+    <aside class="mside"><div class="sh"><b>Your matches</b></div><div class="mlist" id="mlist"></div></aside>
+    <section class="mpane">
+      <div class="noc" id="noc"><div style="font-size:3rem">💕</div><h3>Say hello</h3><p>Pick a match to start chatting.</p></div>
+      <div class="cv" id="cv" hidden>
+        <div class="ch"><button class="ic back" id="back" aria-label="Back to matches">←</button><i class="av" id="chAv"></i><div class="who"><b id="chName"></b><small id="chSub"></small></div><button class="ic" id="mMenu" aria-label="More options">⋯</button>
+          <div class="menu" id="menu" hidden><button id="mUnmatch">Unmatch</button><button id="mReport">Report</button></div></div>
+        <div class="safe" id="safe" hidden>🛡️ Stay safe: don’t share money, bank details or passwords with someone you just met.</div>
+        <div class="msgs" id="msgs" aria-live="polite"></div>
+        <div class="ices" id="ices"></div>
+        <form class="comp" id="form" autocomplete="off"><input id="text" maxlength="500" placeholder="Type a message" aria-label="Message"><button class="sendb" type="submit" aria-label="Send">➤</button></form>
+      </div>
+    </section>
+  </div>
+</div></div>
+
+<!-- PROFILE -->
+<div class="page" id="p-profile"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1400&q=70')"><h1>My Profile</h1></div>
+  <div class="need" data-need hidden><div class="card2"><h3>Create your profile first</h3><a class="btn" href="#discover">Get started</a></div></div>
+  <div class="pgrid2" id="papp" hidden>
+    <div class="card2 pv"><div class="pimg" id="pImg"></div><h2 id="pName"></h2><p class="sub" id="pSub"></p><p id="pBio"></p><div class="tags" id="pTags"></div></div>
+    <div class="card2"><h3>Edit profile</h3>
+      <label class="photo"><input type="file" id="pFile" accept="image/*"><span>📷 Change photo</span></label>
+      <div class="two-f"><input class="f" id="eN" maxlength="25" placeholder="First name"><input class="f" id="eA" type="number" min="18" max="99" placeholder="Age"></div>
+      <select class="f" id="eC" aria-label="City"></select>
+      <textarea class="f" id="eB" rows="3" maxlength="220" placeholder="About me"></textarea>
+      <p class="lbl">Interests (choose up to 5)</p><div class="chips" id="eI"></div>
+      <h3 style="margin-top:14px">Who I’d like to meet</h3>
+      <select class="f" id="eS" aria-label="Show me"><option>Women</option><option>Men</option><option>Everyone</option></select>
+      <div class="two-f"><label class="lbl">Min age <input class="f" id="eMin" type="number" min="18" max="99"></label><label class="lbl">Max age <input class="f" id="eMax" type="number" min="18" max="99"></label></div>
+      <label class="chk"><input type="checkbox" id="eCity"> Only show people in my city</label>
+      <p class="err" id="eErr"></p><button class="btn" id="eSave" style="width:100%">Save changes</button>
+      <div class="danger"><button class="btn out" id="eReset">Reset passes</button><button class="btn out" id="eOut">Delete my profile</button></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ABOUT -->
+<div class="page" id="p-about"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1400&q=70')"><h1>About Spark</h1></div>
+  <div class="two"><div><h2>Dating, minus the pressure</h2><p>Spark is built for real conversations. Share a little about yourself, meet people with similar interests and take things at your own pace.</p><p>Everyone must be 18 or older, and we keep safety front and centre with easy unmatch and report options.</p><a class="btn" href="#discover">Start matching</a></div>
+  <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&h=675&q=70" alt="Happy family and friends" loading="lazy" data-e="💞"></div>
+  <h2 class="sec">Date safely</h2>
+  <div class="ideas">
+    <div><img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=600&h=450&q=70" alt="Meeting in public" loading="lazy" data-e="📍"><h3>📍 Meet in public</h3><p>Choose a busy place for the first few dates.</p></div>
+    <div><img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=600&h=450&q=70" alt="Telling a friend" loading="lazy" data-e="👯"><h3>👯 Tell a friend</h3><p>Share where you’re going and who you’re meeting.</p></div>
+    <div><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=600&h=450&q=70" alt="Protect your data" loading="lazy" data-e="🔒"><h3>🔒 Guard your details</h3><p>Never send money or share bank details.</p></div>
+    <div><img src="https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=600&h=450&q=70" alt="Support" loading="lazy" data-e="🛡️"><h3>🛡️ Trust your instincts</h3><p>If it feels wrong, unmatch or report.</p></div>
+  </div>
+</div></div>
+
+<!-- CONTACT -->
+<div class="page" id="p-contact"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=1400&q=70')"><h1>Contact us</h1></div>
+  <div class="cgrid"><img class="cimg" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&h=675&q=70" alt="Friendly team" loading="lazy" data-e="🤝">
+    <div class="card2"><h3>Say hello</h3><input class="f" id="cn" placeholder="Your name"><textarea class="f" id="ct" rows="4" placeholder="How can we help?"></textarea><button class="btn" id="cs">Send email</button><p class="sub">Or write to <a href="mailto:hello@spark.example">hello@spark.example</a></p></div></div>
+</div></div>
+</main>
+
+<footer><div class="w">
+  <div class="fg">
+    <div><a class="brand" href="#home"><span class="logo">spark<b>.</b></span></a><p>Meet someone special.</p></div>
+    <div><h4>Explore</h4><a href="#discover">Discover</a><a href="#matches">Matches</a><a href="#profile">Profile</a></div>
+    <div><h4>Company</h4><a href="#about">About &amp; safety</a><a href="#contact">Contact</a></div>
+    <div><h4>Get in touch</h4><a href="mailto:hello@spark.example">hello@spark.example</a></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Spark. 18+ only. Demo site: people, photos and chats are fictional or simulated.</div>
+</div></footer>
+
+<div class="modal" id="mm" hidden><div class="mbox match"><div class="hearts" aria-hidden="true">💕</div><h2>It’s a match!</h2><p id="mmTxt"></p><div class="pair"><i class="av big" id="mmMe"></i><i class="av big" id="mmThem"></i></div><div class="mact"><button class="btn" id="mmChat">Send a message</button><button class="btn out" id="mmKeep">Keep swiping</button></div></div></div>
+<div class="toast" id="toast" hidden></div>
+<script src="script.js"></script>
+</body>
+</html>
